@@ -1,0 +1,19 @@
+{
+  "student": [
+    {
+      "name": "chaithanya PR",
+      "email": "chaithanya@gmail.com",
+      "department": "cs",
+      "course": "pfs",
+      "id": "GzdBSIJV33s"
+    },
+    {
+      "name": "harshidha",
+      "email": "harshidha@gmail.com",
+      "department": "eee",
+      "course": "pfs",
+      "id": "cJnULdktj3A"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
